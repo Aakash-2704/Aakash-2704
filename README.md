@@ -2,7 +2,7 @@
 - 
 - 👋 Hi, I’m @Aakash-2704
 - 👀 I’m interested in Data Engineer 
-- 🌱 I’m currently learning Python and R
+- 🌱 I’m currently learning Python
 - 💞️ I’m looking to collaborate on ...
 - 📫 How to reach me is in Linkedin  :- aakashkumardetne
 - 😄 Pronouns: ...
